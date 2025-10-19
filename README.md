@@ -1,0 +1,1 @@
+“Assignments for .NET & C# course (Modules 1-3) covering C# fundamentals, OOP, exception & file handling, collections, algorithms, NUnit testing, advanced C#, MS SQL Server, ASP.NET Core, Web UI essentials, and data binding with ADO.NET & Entity Framework Core. Each topic has a separate folder.”
